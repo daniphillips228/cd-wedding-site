@@ -241,13 +241,25 @@
 
       form.querySelectorAll('.field-error').forEach(el => el.classList.remove('field-error'));
       
+      // reCAPTCHA is best-effort: if it's blocked or slow on a guest's
+      // phone, the RSVP still goes through instead of getting stuck.
+      let token = '';
       try {
-        const token = await grecaptcha.execute('6LdgWPgsAAAAABflx2gn1W6NmlZf0jaLXWkRTpC3', { action: 'rsvp_submit' });
-        document.getElementById('g-recaptcha-response').value = token;
+        if (window.grecaptcha) {
+          token = await Promise.race([
+            new Promise((resolve, reject) => {
+              grecaptcha.ready(() => {
+                grecaptcha.execute('6LdgWPgsAAAAABflx2gn1W6NmlZf0jaLXWkRTpC3', { action: 'rsvp_submit' })
+                  .then(resolve, reject);
+              });
+            }),
+            new Promise((_, reject) => setTimeout(() => reject(new Error('reCAPTCHA timed out')), 5000))
+          ]);
+        }
       } catch (err) {
-        alert('reCAPTCHA failed. Please refresh and try again.');
-        return;
+        console.warn('reCAPTCHA unavailable, submitting anyway:', err);
       }
+      document.getElementById('g-recaptcha-response').value = token;
 
       const submitBtn = form.querySelector('.rsvp-submit');
       submitBtn.disabled = true;
