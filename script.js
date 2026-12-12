@@ -79,3 +79,16 @@ document.addEventListener('click', (e) => {
   document.body.style.opacity = '0';
   setTimeout(() => { window.location.href = href; }, 300);
 });
+
+/* ---------- WEDDING PARTY: color on phones ----------
+   Phones have no hover, so instead each photo fades into color while it's
+   in the middle band of the screen, and back to B&W as you scroll past. */
+(function () {
+  var photos = document.querySelectorAll('.party-photo');
+  if (!photos.length || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia('(hover: hover)').matches) return;   // computers use hover instead
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { e.target.classList.toggle('in-color', e.isIntersecting); });
+  }, { rootMargin: '-35% 0px -35% 0px' });
+  photos.forEach(function (p) { io.observe(p); });
+})();
