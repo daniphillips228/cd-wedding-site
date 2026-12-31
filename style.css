@@ -1488,3 +1488,73 @@ ul { list-style: none; }
      .party-photo img { transition: filter 0.6s ease; }
      .party-photo.in-color img { filter: grayscale(0%); }
    }
+
+/* ============================================================
+   OUR STORY CAROUSEL (index.html)
+   Scoped to the story section only. Doesn't touch nav/logo/footer.
+   ============================================================ */
+.story-inner { max-width: 1040px; }
+
+.story-track {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  border-radius: 22px;
+}
+.story-track:focus-visible { outline: 2px solid var(--navy); outline-offset: 4px; }
+
+.story-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 540px;
+  border-radius: 22px;
+  overflow: hidden;
+  background: rgba(253,246,238,0.6);
+}
+.story-photo { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: var(--pos, 50% 50%); }
+
+.story-text { align-self: center; padding: 2rem 3rem; text-align: left; }
+.story-text h3 {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(2rem, 3.4vw, 2.75rem);
+  line-height: 1.15;
+  color: var(--navy);
+  margin-bottom: 1rem;
+}
+.story-text p { font-weight: 400; font-size: 1.02rem; line-height: 1.75; color: var(--navy); }
+
+.story-controls { display: flex; align-items: center; justify-content: center; gap: 1.25rem; margin-top: 1.5rem; }
+.story-arrow {
+  width: 46px; height: 46px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(28,46,94,0.5);
+  background: transparent;
+  color: var(--navy);
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+}
+.story-arrow:hover:not(:disabled) { background: rgba(253,246,238,0.6); }
+.story-arrow:disabled { opacity: 0.35; cursor: default; }
+.story-dots { display: flex; }
+.story-dot { width: 26px; height: 44px; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+.story-dot::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: rgba(28,46,94,0.3); transition: background 0.2s; }
+.story-dot[aria-current="true"]::before { background: var(--navy); }
+
+/* phones + small tablets: photo on top, words underneath */
+@media (max-width: 768px) {
+  .story-slide { display: block; height: auto; }
+  .story-photo { height: 230px; object-position: var(--pos-phone, 50% 50%); }
+  .story-text { padding: 1.5rem 1.4rem 1.75rem; }
+  .story-text h3 { margin-bottom: 0.7rem; }
+  .story-text p { font-size: 0.97rem; line-height: 1.65; }
+}

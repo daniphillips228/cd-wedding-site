@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Cormorant+Infant:ital,wght@0,300;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=20261230a" />
 </head>
 <body>
 
@@ -19,7 +19,7 @@
       <li class="nav-item has-dropdown">
         <a href="index.html" class="nav-link">Home</a>
         <ul class="dropdown">
-          <li><a href="#our-story">Our Story <span class="nav-soon">(Coming Soon)</span></a></li>
+          <li><a href="#our-story">Our Story</a></li>
           <li><a href="#wedding-party">Wedding Party</a></li>
         </ul>
       </li>
@@ -40,7 +40,7 @@
   <!-- MOBILE MENU -->
   <div class="mobile-menu" id="mobileMenu">
     <a href="index.html">Home</a>
-    <a href="#our-story" class="mobile-sub">Our Story <span class="nav-soon">(Coming Soon)</span></a>
+    <a href="#our-story" class="mobile-sub">Our Story</a>
     <a href="#wedding-party" class="mobile-sub">Wedding Party</a>
     <a href="details.html" class="mobile-section-label">Details</a>
     <a href="details.html#faqs" class="mobile-sub">FAQs</a>
@@ -102,10 +102,75 @@
   <div class="gradient-river">
 
   <section class="gradient-section" id="our-story">
-    <div class="section-inner">
+    <div class="section-inner story-inner">
       <p class="chapter-label">— CHAPTER ONE —</p>
       <h2 class="section-title">Our Story</h2>
-      <span class="pill-btn coming-soon-btn">COMING SOON</span>
+
+      <div class="story-carousel" id="storyCarousel" role="region" aria-roledescription="carousel" aria-label="Our Story">
+        <div class="story-track" id="storyTrack" tabindex="0">
+
+          <!-- 1. The Same Table -->
+          <article class="story-slide" role="group" aria-label="1 of 6">
+            <img class="story-photo" src="our-story/same-table.jpg" alt="Derek and Chelsea dressed up and smiling on a stage in their early days" width="1200" height="1200" loading="lazy" style="--pos:50% 0%; --pos-phone:50% 5%;">
+            <div class="story-text">
+              <h3>The Same Table</h3>
+              <p>Chelsea and Derek first met at a FASA Heritage Dinner, where a mutual friend invited them both to sit at the same table. At the time, they were both in relationships and had no idea that the person across the table would one day become their forever person. But they clicked almost immediately, drawn to each other’s energy, shared sense of humor, and Derek’s infectious laugh.</p>
+            </div>
+          </article>
+
+          <!-- 2. The Dance Class Deal -->
+          <article class="story-slide" role="group" aria-label="2 of 6">
+            <img class="story-photo" src="our-story/dance-class-deal.jpg" alt="Chelsea hugging Derek on a rooftop, both in colorful windbreakers" width="1200" height="1200" loading="lazy" style="--pos:50% 0%; --pos-phone:50% 8%;">
+            <div class="story-text">
+              <h3>The Dance Class Deal</h3>
+              <p>Their friendship really took off through dance. Derek was teaching Mixfit classes at the university gym, while Chelsea was involved in an open dance club. They made a deal: Chelsea would attend one of Derek’s Mixfit classes if he came to a dance class of hers. She held up her end, and Derek followed through on his. What started as a simple trade-off turned into years of dancing, choreographing, cooking together, game nights, and countless late nights fueled by Pizza Time cheesy bread.</p>
+            </div>
+          </article>
+
+          <!-- 3. Four Years of Friendship -->
+          <article class="story-slide" role="group" aria-label="3 of 6">
+            <img class="story-photo" src="our-story/four-years.jpg" alt="Chelsea and Derek laughing together at night" width="1140" height="1140" loading="lazy" style="--pos:50% 50%; --pos-phone:50% 40%;">
+            <div class="story-text">
+              <h3>Four Years of Friendship</h3>
+              <p>Over the next four years, they became inseparable. Through college, a global pandemic, and all the little ups and downs of growing up, they built a friendship full of laughter, shared interests, and always showing up for each other.</p>
+            </div>
+          </article>
+
+          <!-- 4. Then, One Night -->
+          <article class="story-slide" role="group" aria-label="4 of 6">
+            <img class="story-photo" src="our-story/one-night.jpg" alt="Derek kissing Chelsea on the cheek over spaghetti at Disneyland" width="1200" height="1200" loading="lazy" style="--pos:50% 50%; --pos-phone:50% 25%;">
+            <div class="story-text">
+              <h3>Then, One Night</h3>
+              <p>By their final year of college, they were both single, spending nearly every day together, and slowly realizing their friendship might be something more. Then one night, Derek finally kissed Chelsea. After four years of friendship, it felt a little surreal, but they both knew instantly that they were all in.</p>
+            </div>
+          </article>
+
+          <!-- 5. A Home of Their Own -->
+          <article class="story-slide" role="group" aria-label="5 of 6">
+            <img class="story-photo" src="our-story/home.jpg" alt="Derek and Chelsea wearing leis in Hawaii with the ocean behind them" width="1600" height="1200" loading="lazy" style="--pos:100% 50%; --pos-phone:100% 70%;">
+            <div class="story-text">
+              <h3>A Home of Their Own</h3>
+              <p>Since then, they’ve graduated college, moved to Seattle, and started building a life together. Along the way, they’ve traveled everywhere from Hawaii and Arizona to Greece and Paris, with a few Disneyland trips and other adventures sprinkled in. After a year of living in Seattle, they moved in together, and more recently, into a home of their own.</p>
+            </div>
+          </article>
+
+          <!-- 6. The Next Chapter -->
+          <article class="story-slide" role="group" aria-label="6 of 6">
+            <img class="story-photo" src="our-story/next-chapter.jpg" alt="Chelsea and Derek in black formalwear, about to kiss" width="1200" height="1200" loading="lazy" style="--pos:50% 50%; --pos-phone:50% 10%;">
+            <div class="story-text">
+              <h3>The Next Chapter</h3>
+              <p>Through it all, they’ve continued to push each other to grow, find laughter in the everyday, and make the most of every adventure along the way. As they begin this next chapter together, they’re excited for all that’s still to come.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="story-controls">
+          <button type="button" class="story-arrow" id="storyPrev" aria-label="Previous">&#8592;</button>
+          <div class="story-dots" id="storyDots"></div>
+          <button type="button" class="story-arrow" id="storyNext" aria-label="Next">&#8594;</button>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -212,6 +277,6 @@
 
   </div><!-- end .gradient-river -->
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261230a"></script>
 </body>
 </html>
