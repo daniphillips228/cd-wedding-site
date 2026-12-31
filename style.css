@@ -1550,13 +1550,25 @@ ul { list-style: none; }
 .story-dot::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: rgba(28,46,94,0.3); transition: background 0.2s; }
 .story-dot[aria-current="true"]::before { background: var(--navy); }
 
-/* phones + small tablets: photo on top, words underneath */
+/* small tablets: same side-by-side layout, just tighter */
 @media (max-width: 768px) {
-  .story-slide { display: block; height: auto; }
-  .story-photo { height: 230px; object-position: var(--pos-phone, 50% 50%); }
-  .story-text { padding: 1.5rem 1.4rem 1.75rem; }
-  .story-text h3 { margin-bottom: 0.7rem; }
-  .story-text p { font-size: 0.97rem; line-height: 1.65; }
+  .story-text { padding: 1.5rem; }
+}
+
+/* phones: photo stays on the left, words sit beside it and wrap underneath */
+@media (max-width: 600px) {
+  .story-slide { display: block; height: auto; padding: 1.1rem; }
+  .story-photo {
+    float: left;
+    width: 47%;
+    height: 215px;
+    margin: 0.2rem 1rem 0.6rem 0;
+    border-radius: 14px;
+    object-position: var(--pos-phone, 50% 50%);
+  }
+  .story-text { padding: 0; }
+  .story-text h3 { font-size: 1.65rem; margin-bottom: 0.6rem; }
+  .story-text p { font-size: 0.97rem; line-height: 1.6; }
 }
 
 /* ============================================================
