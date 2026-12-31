@@ -223,3 +223,41 @@
     start();
   })();
 })();
+
+/* ---------- TRAVEL GUIDE TABS ---------- */
+(function () {
+  var guide = document.getElementById('travelGuide');
+  if (!guide) return;
+  var tabs = Array.prototype.slice.call(guide.querySelectorAll('.tr-tab'));
+  guide.classList.add('tr-js');
+
+  function show(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).classList.toggle('is-on', on);
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { show(t); });
+    t.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); show(tabs[(i + d + tabs.length) % tabs.length], true); }
+    });
+  });
+  show(tabs[0]);
+
+  // One area open at a time in each tab, and never leave the one you just opened off-screen
+  guide.querySelectorAll('.tr-item > summary').forEach(function (s) {
+    s.addEventListener('click', function () {
+      var item = s.parentNode;
+      if (item.open) return;                       // it's about to close
+      var before = s.getBoundingClientRect().top;
+      item.parentNode.querySelectorAll('.tr-item[open]').forEach(function (o) { o.open = false; });
+      var moved = s.getBoundingClientRect().top - before;
+      if (moved) window.scrollBy({ top: moved, behavior: 'instant' });
+    });
+  });
+})();

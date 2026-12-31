@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Cormorant+Infant:ital,wght@0,300;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261230d" />
+  <link rel="stylesheet" href="style.css?v=20261230e" />
 </head>
 <body>
 
@@ -28,7 +28,7 @@
         <a href="#" class="nav-link">Details</a>
         <ul class="dropdown">
           <li><a href="details.html#faqs">FAQs</a></li>
-          <li><a href="details.html#travel">Travel <span class="nav-soon">(Coming Soon)</span></a></li>
+          <li><a href="details.html#travel">Travel</a></li>
           <li><a href="details.html#registry">Registry</a></li>
         </ul>
       </li>
@@ -45,7 +45,7 @@
     <a href="index.html#wedding-party" class="mobile-sub">Wedding Party</a>
     <a href="details.html" class="mobile-section-label">Details</a>
     <a href="details.html#faqs" class="mobile-sub">FAQs</a>
-    <a href="details.html#travel" class="mobile-sub">Travel <span class="nav-soon">(Coming Soon)</span></a>
+    <a href="details.html#travel" class="mobile-sub">Travel</a>
     <a href="details.html#registry" class="mobile-sub">Registry</a>
   </div>
 
@@ -85,7 +85,7 @@
             <details class="dp-faq-item"><summary>Are my kids allowed to come?<span class="dp-icon"></span></summary><p class="dp-ans">If they're over 16, yes! If not, please reach out to us, and we'll figure out some other options.</p></details>
             <details class="dp-faq-item"><summary>Can I bring a plus one?<span class="dp-icon"></span></summary><p class="dp-ans">No. Seating is limited, so we're being super intentional with everyone who's attending.</p></details>
             <details class="dp-faq-item"><summary>What should I wear?<span class="dp-icon"></span></summary><p class="dp-ans">Picture black tie, high fashion! Elegant, but also colorful. We encourage you to dress up and to also dress in your culture or ethnicity. We'll absolutely love it!</p><p class="dp-ans"><strong>No sneakers, no jeans, no casual wear.</strong> You will not be let in.</p></details>
-            <details class="dp-faq-item"><summary>I'm traveling into town! Where should I stay?<span class="dp-icon"></span></summary><p class="dp-ans">We're putting together hotel options and fun things to do before and after the wedding. Check out the <a href="#travel">Travel section</a> for updates!</p></details>
+            <details class="dp-faq-item"><summary>I'm traveling into town! Where should I stay?<span class="dp-icon"></span></summary><p class="dp-ans">We'd suggest Mukilteo or Lynnwood for the easiest stay. Check out the <a href="#travel">Travel section</a> for hotels, fun things to do, and our favorite places to eat!</p></details>
             <details class="dp-faq-item"><summary>Is there a wedding registry?<span class="dp-icon"></span></summary><p class="dp-ans">Yes! We'd really love contributions to our honeymoon, but if you'd rather not, we'll also have a list of things we need. Head to the <a href="#registry">Registry section</a> for details.</p></details>
             <details class="dp-faq-item"><summary>Is the wedding outdoors or indoors?<span class="dp-icon"></span></summary><p class="dp-ans">The ceremony and cocktail hour will be outdoors, and the reception will be indoors!</p></details>
             <details class="dp-faq-item"><summary>Are pictures allowed during the wedding or reception?<span class="dp-icon"></span></summary><p class="dp-ans"><strong>No phones during the ceremony!</strong> We want everyone to enjoy the moment. During the reception and everything else, go crazy!</p></details>
@@ -99,7 +99,118 @@
     <!-- TRAVEL -->
     <section class="dp-travel" id="travel">
       <h2>Coming into town?</h2>
-      <p class="dp-soon">Coming soon</p>
+      <p class="tr-intro">Welcome to the Pacific Northwest! Here are our favorite places to stay, explore, and eat while you're here. Tap any name to see it on the map.</p>
+
+      <div class="tr-wrap" id="travelGuide">
+        <div class="tr-tabs" role="tablist" aria-label="Travel guide">
+          <button type="button" role="tab" class="tr-tab" id="tab-here" aria-controls="panel-here" aria-selected="true">Getting Here</button>
+          <button type="button" role="tab" class="tr-tab" id="tab-stay" aria-controls="panel-stay" aria-selected="false">Where to Stay</button>
+          <button type="button" role="tab" class="tr-tab" id="tab-do" aria-controls="panel-do" aria-selected="false">Things to Do</button>
+          <button type="button" role="tab" class="tr-tab" id="tab-eat" aria-controls="panel-eat" aria-selected="false">Eat &amp; Drink</button>
+        </div>
+
+        <!-- Getting Here -->
+        <div class="tr-panel" role="tabpanel" id="panel-here" aria-labelledby="tab-here">
+          <div class="tr-list">
+            <details class="dp-faq-item tr-item" open>
+              <summary><span>Flying in<small>Book into Sea-Tac (SEA)</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><p>If you're flying, we recommend booking your flight into Seattle-Tacoma International Airport (SEA). Mukilteo is north of Seattle, about an hour from the airport by car. Traffic can add time, especially on busy summer weekends.</p><p>If you'd rather skip renting a car right away, the light rail runs from the airport through downtown Seattle and up to Lynnwood. From there, you can grab a rideshare or a rental car.</p></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>Getting around<small>Do you need a car?</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><p>Having a car will make exploring much easier, especially if you want to visit Whidbey Island, Woodinville wine country, or some of the smaller waterfront towns.</p><p>If you're mostly staying around Mukilteo, Edmonds, Lynnwood, and Seattle, you can get by with rideshares and public transportation.</p></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>The Mukilteo–Clinton ferry<small>20 minutes to Whidbey Island</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><p>One of the fun things about staying in Mukilteo is that the ferry to Whidbey Island is right by the waterfront! It takes about 20 minutes each way, and you can bring your car or just walk on.</p><p>If you're bringing a car on a summer weekend, check the schedule and wait times ahead of time through <a href="https://wsdot.wa.gov/travel/washington-state-ferries" target="_blank" rel="noopener">Washington State Ferries</a>.</p></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>What to pack<small>Bring a light jacket</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><p>Late July is usually a lovely time to be here, but evenings near the water can get cool. We recommend bringing a light jacket, even if the daytime forecast looks warm!</p></div>
+            </details>
+          </div>
+        </div>
+
+        <!-- Where to Stay -->
+        <div class="tr-panel" role="tabpanel" id="panel-stay" aria-labelledby="tab-stay">
+          <p class="tr-lead">If you're coming mainly for the wedding, Mukilteo or Lynnwood is the easiest stay. Summer fills up, so book early!</p>
+          <div class="tr-list">
+            <details class="dp-faq-item tr-item" open>
+              <summary><span>Mukilteo<small>Closest to the wedding</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><ul class="tr-places"><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Silver+Cloud+Hotel+%E2%80%93+Mukilteo+Waterfront+WA" target="_blank" rel="noopener">Silver Cloud Hotel – Mukilteo Waterfront</a></strong><span>Our top pick for location! Right by the ferry terminal and an easy walk to Rosehill, so no worrying about driving afterward.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Staybridge+Suites+Everett+%E2%80%93+Paine+Field+WA" target="_blank" rel="noopener">Staybridge Suites Everett – Paine Field</a></strong><span>Apartment-style suites with a little more room. Great for longer stays or families.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hilton+Garden+Inn+Seattle+North%2FEverett+WA" target="_blank" rel="noopener">Hilton Garden Inn Seattle North/Everett</a></strong><span>A comfortable, familiar hotel near Paine Field. Good if you plan to have a car.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=TownePlace+Suites+by+Marriott+Seattle+Everett%2FMukilteo+WA" target="_blank" rel="noopener">TownePlace Suites by Marriott Seattle Everett/Mukilteo</a></strong><span>Suites with kitchens, helpful if you're staying several nights.</span></li></ul></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>Lynnwood<small>More hotels, near the light rail</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><p>A convenient home base for both Mukilteo and Seattle, with more hotels, shopping, and restaurants.</p><ul class="tr-places"><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hampton+Inn+Suites+Seattle+North+Lynnwood+WA" target="_blank" rel="noopener">Hampton Inn &amp; Suites Seattle-North/Lynnwood</a></strong><span>Near Alderwood Mall, restaurants, and major roads.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Homewood+Suites+by+Hilton+Lynnwood+Seattle+Everett+WA" target="_blank" rel="noopener">Homewood Suites by Hilton Lynnwood Seattle Everett</a></strong><span>All suites, with extra space and kitchens. Nice for families.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=La+Quinta+Inn+by+Wyndham+Lynnwood+WA" target="_blank" rel="noopener">La Quinta Inn by Wyndham Lynnwood</a></strong><span>A more budget-friendly stay near shopping and the light rail.</span></li></ul></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>Whidbey Island<small>A little island getaway</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><p>A slower-paced island weekend with cute towns, local shops, beaches, and beautiful views.</p><ul class="tr-places"><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Saratoga+Inn+Langley+WA" target="_blank" rel="noopener">Saratoga Inn</a></strong><span>A cozy inn in the heart of Langley with water and mountain views.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Inn+at+Langley+WA" target="_blank" rel="noopener">The Inn at Langley</a></strong><span>A waterfront inn with a romantic, special-occasion feel.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Langley+Motel+WA" target="_blank" rel="noopener">Langley Motel</a></strong><span>Smaller and more casual, within walking distance of downtown Langley.</span></li></ul><p class="tr-note"><strong>Ferry note:</strong> you'll need to take the ferry to the wedding and back again afterward. The crossing is about 20 minutes, but summer weekend waits can add time, especially with a car. Be sure to plan ahead!</p></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>Woodinville<small>A wine country weekend</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><p>Wineries, tasting rooms, and beautiful properties. It's farther from the wedding than Mukilteo or Lynnwood, but a great option if you want to explore wine country.</p><ul class="tr-places"><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Willows+Lodge+Woodinville+WA" target="_blank" rel="noopener">Willows Lodge</a></strong><span>A Pacific Northwest-style lodge in the heart of wine country.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hampton+Inn+Suites+Seattle+Woodinville+WA" target="_blank" rel="noopener">Hampton Inn &amp; Suites Seattle/Woodinville</a></strong><span>A more casual option close to the wineries and restaurants.</span></li></ul></div>
+            </details>
+          </div>
+        </div>
+
+        <!-- Things to Do -->
+        <div class="tr-panel" role="tabpanel" id="panel-do" aria-labelledby="tab-do">
+          <aside class="tr-story">
+            <p class="tr-story-label">A special place in our story</p>
+            <h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Kerry+Park+Seattle+WA" target="_blank" rel="noopener">Kerry Park</a></h3>
+            <p>The first time Derek and I visited Seattle together was after our first international trip to Greece. We were still adjusting to the time change, so instead of sleeping, we stayed up all night and drove in to watch the sunrise at Kerry Park. We fell in love with the views that morning. A year later, Derek brought me back to that very same spot and proposed!</p>
+          </aside>
+          <div class="tr-list">
+            <details class="dp-faq-item tr-item">
+              <summary><span>Mukilteo<small>Right by the venue</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><ul class="tr-places"><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Mukilteo+Lighthouse+Park+WA" target="_blank" rel="noopener">Mukilteo Lighthouse Park</a></strong><span>One of the prettiest spots in town! Walk the waterfront and watch the ferries. Especially lovely around sunset.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Mukilteo+waterfront+WA" target="_blank" rel="noopener">The waterfront</a></strong><span>Grab a coffee, take a walk, or find a spot to sit and watch the boats.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Mukilteo+Ferry+Terminal+WA" target="_blank" rel="noopener">The ferry to Whidbey</a></strong><span>Even without a full day trip, the ride itself is a fun Pacific Northwest experience.</span></li></ul></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>Seattle<small>Give it at least a day</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><h4>Pike Place Market</h4><p>A classic for good reason. Go early in the day if you can, since summers get busy.</p><ul class="tr-places tr-two"><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Maiz+Pike+Place+Seattle+WA" target="_blank" rel="noopener">Maíz</a></strong><span>Mexican food</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Pike+Place+Chowder+Seattle+WA" target="_blank" rel="noopener">Pike Place Chowder</a></strong><span>A Seattle favorite</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=indi+chocolate+Seattle+WA" target="_blank" rel="noopener">indi chocolate</a></strong><span>Made with cacao from around the world</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Truffle+Queen+Seattle+WA" target="_blank" rel="noopener">Truffle Queen</a></strong><span>Specialty truffle products</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Rachel%27s+Ginger+Beer+Pike+Place+Seattle+WA" target="_blank" rel="noopener">Rachel's Ginger Beer</a></strong><span>A refreshing stop with fun flavors</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Turkish+Delight+Pike+Place+Seattle+WA" target="_blank" rel="noopener">Turkish Delight</a></strong><span>We love their lentil soup to go</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hellenika+Cultured+Creamery+Seattle+WA" target="_blank" rel="noopener">Hellenika Cultured Creamery</a></strong><span>If you spot it, get the ice cream!</span></li></ul><h4>Ballard</h4><p>Such a cute neighborhood with boutiques, restaurants, and breweries. Walk around Ballard Avenue and check out the <a href="https://www.google.com/maps/search/?api=1&amp;query=Ballard+Locks+WA" target="_blank" rel="noopener">Ballard Locks</a>.</p><h4>Capitol Hill</h4><p>Restaurants, coffee shops, boutiques, and a little nightlife.</p><h4>Queen Anne &amp; Seattle Center</h4><p>See the <a href="https://www.google.com/maps/search/?api=1&amp;query=Space+Needle+Seattle+WA" target="_blank" rel="noopener">Space Needle</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Chihuly+Garden+and+Glass+Seattle+WA" target="_blank" rel="noopener">Chihuly Garden and Glass</a>, and <a href="https://www.google.com/maps/search/?api=1&amp;query=Kerry+Park+Seattle+WA" target="_blank" rel="noopener">Kerry Park</a>.</p><h4>Alki Beach</h4><p>Skyline views from across the water, plus a long path for walking or biking. Grab a bite at <a href="https://www.google.com/maps/search/?api=1&amp;query=Fire+Tacos+Alki+Seattle+WA" target="_blank" rel="noopener">Fire Tacos</a>!</p><h4>Discovery Park</h4><p>Trails, open green space, and gorgeous views of Puget Sound at <a href="https://www.google.com/maps/search/?api=1&amp;query=Discovery+Park+Seattle+WA" target="_blank" rel="noopener">Discovery Park</a>, without leaving the city.</p></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>Edmonds<small>A relaxed waterfront afternoon</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><p>One of our favorite nearby towns! Browse the shops along Main Street, walk down to the marina, and grab a bite at <a href="https://www.google.com/maps/search/?api=1&amp;query=Ono+Poke+Edmonds+WA" target="_blank" rel="noopener">Ono Poke</a>.</p><p>Here on a Saturday? Check out the summer farmers market. Just look up the 2027 schedule closer to your visit.</p></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>Whidbey Island<small>Worth it for an extra day</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><ul class="tr-places"><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Langley+WA" target="_blank" rel="noopener">Langley</a></strong><span>A charming, walkable little town with shops and restaurants.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Coupeville+WA" target="_blank" rel="noopener">Coupeville</a></strong><span>A historic waterfront town with beautiful views.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Ebey%27s+Landing+Whidbey+Island+WA" target="_blank" rel="noopener">Ebey's Landing</a></strong><span>Gorgeous coastal views and hiking.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Freeland+WA" target="_blank" rel="noopener">Freeland</a></strong><span>A nice area to explore as you make your way around the island.</span></li></ul></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>Woodinville wine country<small>Arrange a ride ahead of time</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><ul class="tr-places"><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Chateau+Ste.+Michelle+Woodinville+WA" target="_blank" rel="noopener">Chateau Ste. Michelle</a></strong><span>A beautiful winery with a lovely property.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=DeLille+Cellars+Woodinville+WA" target="_blank" rel="noopener">DeLille Cellars</a></strong><span>Great for wine tasting.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Herbfarm+Woodinville+WA" target="_blank" rel="noopener">The Herbfarm</a></strong><span>A special dining experience for a memorable meal.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Woodinville+Whiskey+Co.+WA" target="_blank" rel="noopener">Woodinville Whiskey Co.</a></strong><span>A local stop for whiskey fans.</span></li></ul></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>More summer ideas<small>Markets, whales, shopping</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><ul class="tr-plain"><li>Catch a sunset along the Mukilteo or Edmonds waterfront.</li><li>Explore a farmers market. Our favs are Edmonds, Fremont, Ballard, Everett, and U District.</li><li>Take a whale-watching tour from the Everett or Puget Sound area.</li><li>Go kayaking or paddleboarding.</li><li>Visit a glassblowing studio.</li><li>Find an outdoor concert or summer event.</li><li>Or Derek's fav, shopping! Try <a href="https://www.google.com/maps/search/?api=1&amp;query=Alderwood+Mall+WA" target="_blank" rel="noopener">Alderwood Mall</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Seattle+Premium+Outlets+WA" target="_blank" rel="noopener">Seattle Premium Outlets</a> in Tulalip, and <a href="https://www.google.com/maps/search/?api=1&amp;query=University+Village+Seattle+WA" target="_blank" rel="noopener">U Village</a>.</li></ul></div>
+            </details>
+          </div>
+        </div>
+
+        <!-- Eat & Drink -->
+        <div class="tr-panel" role="tabpanel" id="panel-eat" aria-labelledby="tab-eat">
+          <div class="tr-list">
+            <details class="dp-faq-item tr-item" open>
+              <summary><span>Restaurants<small>Our favorites around Seattle</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><ul class="tr-places"><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Miss+Pho+Greenwood+Seattle+WA" target="_blank" rel="noopener">Miss Pho</a></strong><span>Our favorite pho! Greenwood is where Derek and I had our first place together, and we went so often that we were on a first-name basis. It will always have a special place in our hearts.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Homer+restaurant+Seattle+WA" target="_blank" rel="noopener">Homer</a></strong><span>Mediterranean and Middle Eastern-inspired. Perfect for a special dinner.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Ramen+Danbo+Capitol+Hill+Seattle+WA" target="_blank" rel="noopener">Ramen Danbo</a></strong><span>A favorite ramen stop in Capitol Hill.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Exit+5+Korean+BBQ+WA" target="_blank" rel="noopener">Exit 5 Korean BBQ</a></strong><span>We love their Korean BBQ! A Ballard location is on the way, so check the location and hours closer to your visit.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Umi+Sake+House+Seattle+WA" target="_blank" rel="noopener">Umi Sake House</a></strong><span>Sushi and Japanese food.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=La+Fontana+Siciliana+Seattle+WA" target="_blank" rel="noopener">La Fontana Siciliana</a></strong><span>For when you're craving Italian.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Von%27s+1000+Spirits+WA" target="_blank" rel="noopener">Von's</a></strong><span>Fun food and drinks, in Seattle and Woodinville.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Matador+restaurant+Seattle+WA" target="_blank" rel="noopener">Matador</a></strong><span>Lively Mexican-inspired food and drinks.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Ludi%27s+Seattle+WA" target="_blank" rel="noopener">Ludi's</a></strong><span>Breakfast or brunch.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Ono+Poke+Edmonds+WA" target="_blank" rel="noopener">Ono Poke</a></strong><span>Fresh and casual in Edmonds.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Fire+Tacos+Alki+Seattle+WA" target="_blank" rel="noopener">Fire Tacos</a></strong><span>A fun addition to an Alki beach day.</span></li></ul></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>Seafood &amp; oysters<small>Oysters, crab, seafood boils</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><ul class="tr-places"><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Walrus+and+the+Carpenter+Seattle+WA" target="_blank" rel="noopener">The Walrus and the Carpenter</a></strong><span>A wonderful little oyster bar in Ballard.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Taylor+Shellfish+Oyster+Bar+Seattle+WA" target="_blank" rel="noopener">Taylor Shellfish Oyster Bar</a></strong><span>Another local oyster option.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Crawfish+Chef+Seattle+WA" target="_blank" rel="noopener">Crawfish Chef</a></strong><span>One of our favorite spots for a seafood boil, in Roosevelt.</span></li></ul></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>Coffee<small>We take it seriously around here</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><ul class="tr-places"><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Coffeeholic+House+Seattle+WA" target="_blank" rel="noopener">Coffeeholic</a></strong><span>Vietnamese-inspired coffee drinks, with multiple locations.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Mercurys+Coffee+Co+WA" target="_blank" rel="noopener">Mercury Coffee</a></strong><span>A local stop with plenty of drink options.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Diva+Espresso+Seattle+WA" target="_blank" rel="noopener">Diva Espresso</a></strong><span>A Seattle-area favorite.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Nana%27s+Green+Tea+Seattle+WA" target="_blank" rel="noopener">Nana's Green Tea</a></strong><span>Matcha and Japanese-inspired sweets in Capitol Hill.</span></li></ul></div>
+            </details>
+            <details class="dp-faq-item tr-item">
+              <summary><span>Dessert<small>Save room</small></span><span class="dp-icon"></span></summary>
+              <div class="tr-body"><ul class="tr-places"><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Coche+Valley+Dessert+Cafe+Seattle+WA" target="_blank" rel="noopener">Coche Valley Dessert Cafe</a></strong><span>Their OG bingsoo is Chels's favorite dessert! It's a light, fluffy Korean shaved ice, perfect for a warm day.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Indigo+Cow+Seattle+WA" target="_blank" rel="noopener">Indigo Cow</a></strong><span>Brûléed soft serve. We especially love the sweet potato flavor!</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hellenika+Cultured+Creamery+Seattle+WA" target="_blank" rel="noopener">Hellenika Cultured Creamery</a></strong><span>We love their ice cream! Look for it at local grocery stores too, including PCC.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Snowy+Village+Seattle+WA" target="_blank" rel="noopener">Snowy Village</a></strong><span>Another option for bingsoo.</span></li><li><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=LUMI+Dessert+Cafe+Lynnwood+WA" target="_blank" rel="noopener">Lumi</a></strong><span>Convenient if you're around Lynnwood.</span></li></ul></div>
+            </details>
+          </div>
+        </div>
+      </div>
     </section>
 
     <div class="dp-divider" aria-hidden="true"><span>✦</span></div>
@@ -123,6 +234,6 @@
   </div><!-- end .gradient-river -->
 
   <script src="script.js"></script>
-  <script src="details.js?v=20261010i"></script>
+  <script src="details.js?v=20261230e"></script>
 </body>
 </html>
