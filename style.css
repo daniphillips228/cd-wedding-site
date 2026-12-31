@@ -1583,3 +1583,16 @@ ul { list-style: none; }
   #our-story { padding-bottom: 1.5rem; }
   #wedding-party { padding-top: 2.25rem; padding-bottom: 3.5rem; }
 }
+
+/* ============================================================
+   REGISTRY BUTTON (details.html) — now a real link
+   ============================================================ */
+.dp-btn-link {
+  cursor: pointer;
+  color: var(--cream);
+  background: var(--navy);
+  border-color: var(--navy);
+  transition: background 0.2s, color 0.2s;
+}
+.dp-btn-link:hover { background: transparent; color: var(--navy); }
+.dp-btn-link:focus-visible { outline: 2px solid var(--navy); outline-offset: 4px; }
