@@ -1558,3 +1558,16 @@ ul { list-style: none; }
   .story-text h3 { margin-bottom: 0.7rem; }
   .story-text p { font-size: 0.97rem; line-height: 1.65; }
 }
+
+/* ============================================================
+   HOME PAGE SPACING (index.html)
+   Tighter gap between Our Story + Wedding Party, and above the footer.
+   ============================================================ */
+#our-story { padding-bottom: 2.5rem; }
+#wedding-party { padding-top: 3rem; padding-bottom: 5rem; scroll-margin-top: 64px; }  /* scroll-margin keeps the title clear of the nav when you jump here */
+.closing-cta { padding-top: 0; }
+
+@media (max-width: 768px) {
+  #our-story { padding-bottom: 1.5rem; }
+  #wedding-party { padding-top: 2.25rem; padding-bottom: 3.5rem; }
+}
